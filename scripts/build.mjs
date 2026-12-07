@@ -29,7 +29,7 @@ async function loadChangelogs() {
   for (const { slug } of GAMES) {
     const res = await fetch(`${RAW}/${slug}/changelog.ts`);
     if (!res.ok) throw new Error(`${slug} changelog: HTTP ${res.status}`);
-    const releases = parseChangelog(await res.text());
+    const releases = parseChangelog(await res.text(), (w) => warn(`${slug} changelog: ${w}`));
     if (!releases.length) throw new Error(`${slug} changelog: no releases parsed`);
     byGame[slug] = releases;
   }

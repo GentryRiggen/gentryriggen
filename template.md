@@ -15,7 +15,7 @@ Director of Software Engineering at [John Burns Research and Consulting](https:/
 
 - 🤖 **AI, from both sides.** We build *with* AI: agentic coding, AI code review and evals built into how we ship, so a small team moves like a big one. And we build AI *into* our products, so the people who use them can ask questions in plain English and get answers they can trust.
 - 🧠 **[Knowling](https://knowling.ai)**: a private memory that works with your AI. End-to-end encrypted, so the server never sees your notes in the clear. Passkey sign-in, live views of anything you keep, and an MCP server so Claude and ChatGPT can read your memory only when you say so.
-- 🎮 **Six games for my kids**, each one a home-screen app on their iPads, with its own version number and a changelog a six-year-old can follow. Go play one 👇
+- 🎮 **Six games for my kids**, each one a home-screen app on their iPads, with its own version number and a changelog a kid can follow. Go play one 👇
 
 ### Play something I made
 
@@ -83,6 +83,6 @@ Director of Software Engineering at [John Burns Research and Consulting](https:/
 
 ### Off the clock
 
-CrossFit at 7 a.m. every weekday. I can walk on my hands. Serious about cheeseburgers. Dad jokes on request.
+CrossFit every weekday. I can walk on my hands. Serious about cheeseburgers. Dad jokes on request.
 
 **[gentryriggen.com](https://gentryriggen.com)** · **[LinkedIn](https://www.linkedin.com/in/gentryriggen)**

@@ -26,3 +26,13 @@ test("height grows with line count", () => {
   const long = renderTerminalSvg(lines, "dark").match(/viewBox="0 0 840 (\d+)"/)[1];
   assert.ok(Number(long) > Number(short));
 });
+
+test("each typing cover is removed once its command is typed (WebKit can stop steps() one short)", () => {
+  const svg = renderTerminalSvg([{ kind: "cmd", text: "cat now.md" }], "dark");
+  const style = svg.match(/<rect class="cover"[^>]*style="([^"]+)"/)[1];
+  const [, typeDelay] = style.match(/type \d+ms steps\(\d+\) (\d+)ms/);
+  const [, typed] = style.match(/type (\d+)ms/);
+  const [, goneDelay] = style.match(/gone 1ms linear (\d+)ms/);
+  assert.equal(Number(goneDelay), Number(typeDelay) + Number(typed));
+  assert.ok(svg.includes("@keyframes gone"));
+});

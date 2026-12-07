@@ -21,10 +21,12 @@ export function renderTerminalSvg(lines, theme) {
         const typed = line.text.length * TYPE_MS;
         clock += typed + PAUSE_MS;
         const x = LEFT + 2 * CHAR_W; // after "$ "
-        const coverW = Math.ceil(line.text.length * CHAR_W) + 6;
+        // One character of overshoot absorbs wider fonts; the cover is also
+        // faded out when typing ends, since WebKit can stop steps() one short.
+        const coverW = Math.ceil((line.text.length + 1) * CHAR_W) + 6;
         return `<g class="l" style="animation-delay:${delay}ms">
     <text x="${LEFT}" y="${y}"><tspan class="prompt">$</tspan> <tspan class="cmd">${escapeXml(line.text)}</tspan></text>
-    <rect class="cover" x="${x - 1}" y="${y - FONT}" width="${coverW}" height="${FONT + 6}" style="--w:${coverW}px;animation-duration:${typed}ms;animation-timing-function:steps(${Math.max(1, line.text.length)});animation-delay:${delay}ms"/>
+    <rect class="cover" x="${x - 1}" y="${y - FONT}" width="${coverW}" height="${FONT + 6}" style="--w:${coverW}px;animation:type ${typed}ms steps(${Math.max(1, line.text.length)}) ${delay}ms both, gone 1ms linear ${delay + typed}ms forwards"/>
   </g>`;
       }
       clock += 120;
@@ -44,11 +46,12 @@ export function renderTerminalSvg(lines, theme) {
     .accent { fill: ${t.accent}; font-weight: 600; }
     .link { fill: ${t.link}; }
     .title { font-size: 12px; fill: ${t.muted}; }
-    .cover { fill: ${t.bg}; animation-name: type; animation-fill-mode: both; }
+    .cover { fill: ${t.bg}; }
     .l { opacity: 0; animation: show 1ms linear both; }
     .cursor { fill: ${t.ok}; opacity: 0; animation: show 1ms linear both, blink 1s step-end infinite; }
     @keyframes show { to { opacity: 1; } }
     @keyframes type { from { transform: translateX(0); } to { transform: translateX(var(--w)); } }
+    @keyframes gone { to { opacity: 0; } }
     @keyframes blink { 50% { fill-opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
       .l, .cursor { opacity: 1; animation: none; }

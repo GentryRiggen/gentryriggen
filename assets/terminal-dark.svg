@@ -8,11 +8,12 @@
     .accent { fill: #fb923c; font-weight: 600; }
     .link { fill: #86efac; }
     .title { font-size: 12px; fill: #9ca3af; }
-    .cover { fill: #000000; animation-name: type; animation-fill-mode: both; }
+    .cover { fill: #000000; }
     .l { opacity: 0; animation: show 1ms linear both; }
     .cursor { fill: #4ade80; opacity: 0; animation: show 1ms linear both, blink 1s step-end infinite; }
     @keyframes show { to { opacity: 1; } }
     @keyframes type { from { transform: translateX(0); } to { transform: translateX(var(--w)); } }
+    @keyframes gone { to { opacity: 0; } }
     @keyframes blink { 50% { fill-opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
       .l, .cursor { opacity: 1; animation: none; }
@@ -25,19 +26,19 @@
   <text x="420" y="20" text-anchor="middle" class="title">gentry@colorado: ~</text>
   <g class="l" style="animation-delay:400ms">
     <text x="28" y="64"><tspan class="prompt">$</tspan> <tspan class="cmd">whoami</tspan></text>
-    <rect class="cover" x="45" y="49" width="60" height="21" style="--w:60px;animation-duration:270ms;animation-timing-function:steps(6);animation-delay:400ms"/>
+    <rect class="cover" x="45" y="49" width="69" height="21" style="--w:69px;animation:type 270ms steps(6) 400ms both, gone 1ms linear 670ms forwards"/>
   </g>
   <g class="l" style="animation-delay:1020ms"><text x="28" y="90" class="accent">Gentry Riggen · Director of Software Engineering</text></g>
   <g class="l" style="animation-delay:1140ms">
     <text x="28" y="116"><tspan class="prompt">$</tspan> <tspan class="cmd">cat now.md</tspan></text>
-    <rect class="cover" x="45" y="101" width="96" height="21" style="--w:96px;animation-duration:450ms;animation-timing-function:steps(10);animation-delay:1140ms"/>
+    <rect class="cover" x="45" y="101" width="105" height="21" style="--w:105px;animation:type 450ms steps(10) 1140ms both, gone 1ms linear 1590ms forwards"/>
   </g>
   <g class="l" style="animation-delay:1940ms"><text x="28" y="142" class="out">▸ building AI into our products, and building with it</text></g>
   <g class="l" style="animation-delay:2060ms"><text x="28" y="168" class="out">▸ knowling.ai: a private memory that works with your AI</text></g>
   <g class="l" style="animation-delay:2180ms"><text x="28" y="194" class="out">▸ 6 games for my kids · 217 releases in the last 12 months</text></g>
   <g class="l" style="animation-delay:2300ms">
     <text x="28" y="220"><tspan class="prompt">$</tspan> <tspan class="cmd">./ship --latest</tspan></text>
-    <rect class="cover" x="45" y="205" width="141" height="21" style="--w:141px;animation-duration:675ms;animation-timing-function:steps(15);animation-delay:2300ms"/>
+    <rect class="cover" x="45" y="205" width="150" height="21" style="--w:150px;animation:type 675ms steps(15) 2300ms both, gone 1ms linear 2975ms forwards"/>
   </g>
   <g class="l" style="animation-delay:3325ms"><text x="28" y="246" class="ok">✓ Shipwreck 1.35.0 · The Icon of the Seas</text></g>
   <rect class="cursor" x="28" y="259" width="9" height="17" style="animation-delay:3445ms, 3445ms"/>
