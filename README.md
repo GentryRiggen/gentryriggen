@@ -9,12 +9,12 @@
 
 ## I turn ideas into things you can click.
 
-Director of Software Engineering at [John Burns Research and Consulting](https://jbrec.com), where I lead the reimagining of its platform: the products, the architecture, the team and the AI inside it. I came in as the first full-time product engineer, with a blank page. 15 years of shipping, from defense systems at Lockheed Martin to apps that tens of thousands of people open every month. Based in Colorado. 🏔️
+I lead software engineering at [John Burns Research and Consulting](https://jbrec.com), where we're rebuilding the platform and putting AI into the products our clients use every day. I still write code most days, mostly alongside AI agents, and 15 years in I'm more excited about building than ever. Based in Colorado. 🏔️
 
 ### What I'm into right now
 
-- 🤖 **AI, from both sides.** We build *with* AI: agentic coding, AI code review and evals built into how we ship, so a small team moves like a big one. And we build AI *into* our products, so the people who use them can ask questions in plain English and get answers they can trust.
-- 🧠 **[Knowling](https://knowling.ai)**: a private memory that works with your AI. End-to-end encrypted, so the server never sees your notes in the clear. Passkey sign-in, live views of anything you keep, and an MCP server so Claude and ChatGPT can read your memory only when you say so.
+- 🤖 **AI, from both sides.** My team builds *with* AI agents every day: they write a lot of the code, review it and test it, and we get to spend our time on what to build and whether it's right. We're also putting AI *into* our products, so people can ask questions in plain English and get answers they can trust.
+- 🧠 **[Knowling](https://knowling.ai)**, my favorite side project right now: a private memory that works with your AI. End-to-end encrypted, so the server never sees your notes in the clear. Passkey sign-in, live views of anything you keep, and an MCP server so Claude and ChatGPT can read your memory only when you say so.
 - 🎮 **Six games for my kids**, each one a home-screen app on their iPads, with its own version number and a changelog a kid can follow. Go play one 👇
 
 ### Play something I made
@@ -78,7 +78,7 @@ Director of Software Engineering at [John Burns Research and Consulting](https:/
 
 | | |
 |---|---|
-| **JBREC** · Director of Software Engineering | Leading the reimagined platform and its AI products, from the first line of code and the first hire. |
+| **JBREC** · Director of Software Engineering | Leading the team that's rebuilding the platform and bringing AI into it. Still writing code most days. |
 | **Lucra Sports** · Backend Lead | Led the backend for a multi-tenant sports-contest platform. |
 | **Side** · Payments Team Lead | Led 10+ engineers building payments for a real-estate platform. |
 | **IMS Global / 1EdTech** · Lead Engineer | Led a full platform rewrite and grew the team from 2 engineers to 9. Moved 500 files to TypeScript and raised accessibility scores from ~30% to 93–100%. |
