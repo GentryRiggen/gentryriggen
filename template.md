@@ -22,34 +22,34 @@ Director of Software Engineering at [John Burns Research and Consulting](https:/
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/shipwreck"><img src="assets/games/shipwreck.png" alt="Shipwreck"></a><br>
+      <a href="https://gentryriggen.com/shipwreck"><img src="assets/games/shipwreck.jpg" alt="Shipwreck"></a><br>
       <b><a href="https://gentryriggen.com/shipwreck">Shipwreck</a></b><br>
       <sub>A realistic sinking-ship simulator. Watch the Titanic's last night unfold, or open the hull yourself and see if she stays afloat.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/flamelings"><img src="assets/games/flamelings.png" alt="Flamelings"></a><br>
+      <a href="https://gentryriggen.com/flamelings"><img src="assets/games/flamelings.jpg" alt="Flamelings"></a><br>
       <b><a href="https://gentryriggen.com/flamelings">Flamelings</a></b><br>
       <sub>Hatch a little flame pet, feed it, play with it and dress it up. Friend codes let pets visit each other.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/planet-smasher"><img src="assets/games/planet-smasher.png" alt="Planet Smasher"></a><br>
+      <a href="https://gentryriggen.com/planet-smasher"><img src="assets/games/planet-smasher.jpg" alt="Planet Smasher"></a><br>
       <b><a href="https://gentryriggen.com/planet-smasher">Planet Smasher</a></b><br>
       <sub>Smash planets with asteroids and more, and watch the people on them scatter. Silly, and in 3D.</sub>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/ship-builder"><img src="assets/games/ship-builder.png" alt="Ship Builder"></a><br>
+      <a href="https://gentryriggen.com/ship-builder"><img src="assets/games/ship-builder.jpg" alt="Ship Builder"></a><br>
       <b><a href="https://gentryriggen.com/ship-builder">Ship Builder</a></b><br>
       <sub>Build your own Titanic-era ocean liner from snap-together parts, then check whether there are enough lifeboats.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/plane-builder"><img src="assets/games/plane-builder.png" alt="Plane Builder"></a><br>
+      <a href="https://gentryriggen.com/plane-builder"><img src="assets/games/plane-builder.jpg" alt="Plane Builder"></a><br>
       <b><a href="https://gentryriggen.com/plane-builder">Plane Builder</a></b><br>
       <sub>Launch a plane from a slingshot, earn coins, upgrade it and fly all the way to the finish line.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/ever-onward"><img src="assets/games/ever-onward.png" alt="Ever Onward"></a><br>
+      <a href="https://gentryriggen.com/ever-onward"><img src="assets/games/ever-onward.jpg" alt="Ever Onward"></a><br>
       <b><a href="https://gentryriggen.com/ever-onward">Ever Onward</a></b><br>
       <sub>Little machines, one simple goal each. An incremental game where a lighthouse robot keeps the light on.</sub>
     </td>
