@@ -27,26 +27,9 @@ I lead software engineering at [John Burns Research and Consulting](https://jbre
       <sub>A realistic sinking-ship simulator. Watch the Titanic's last night unfold, or open the hull yourself and see if she stays afloat.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/flamelings"><img src="assets/games/flamelings.jpg" alt="Flamelings"></a><br>
-      <b><a href="https://gentryriggen.com/flamelings">Flamelings</a></b><br>
-      <sub>Hatch a little flame pet, feed it, play with it and dress it up. Friend codes let pets visit each other.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/planet-smasher"><img src="assets/games/planet-smasher.jpg" alt="Planet Smasher"></a><br>
-      <b><a href="https://gentryriggen.com/planet-smasher">Planet Smasher</a></b><br>
-      <sub>Smash planets with asteroids and more, and watch the people on them scatter. Silly, and in 3D.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://gentryriggen.com/ship-builder"><img src="assets/games/ship-builder.jpg" alt="Ship Builder"></a><br>
       <b><a href="https://gentryriggen.com/ship-builder">Ship Builder</a></b><br>
       <sub>Build your own Titanic-era ocean liner from snap-together parts, then check whether there are enough lifeboats.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://gentryriggen.com/plane-builder"><img src="assets/games/plane-builder.jpg" alt="Plane Builder"></a><br>
-      <b><a href="https://gentryriggen.com/plane-builder">Plane Builder</a></b><br>
-      <sub>Launch a plane from a slingshot, earn coins, upgrade it and fly all the way to the finish line.</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://gentryriggen.com/ever-onward"><img src="assets/games/ever-onward.jpg" alt="Ever Onward"></a><br>
@@ -55,6 +38,8 @@ I lead software engineering at [John Burns Research and Consulting](https://jbre
     </td>
   </tr>
 </table>
+
+More games: [Flamelings](https://gentryriggen.com/flamelings) · [Planet Smasher](https://gentryriggen.com/planet-smasher) · [Plane Builder](https://gentryriggen.com/plane-builder)
 
 ### Recently shipped
 
