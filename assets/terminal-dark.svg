@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" role="img" aria-label="$ whoami / Gentry Riggen · Director of Software Engineering / $ cat now.md / ▸ building AI into our products, and building with it / ▸ knowling.ai: a private memory that works with your AI / ▸ 6 games for my kids · 217 releases in the last 12 months / $ ./ship --latest / ✓ Shipwreck 1.35.0 · The Icon of the Seas">
+  <style>
+    text { font: 15px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; white-space: pre; }
+    .prompt { fill: #fbbf24; }
+    .cmd { fill: #f3f4f6; font-weight: 600; }
+    .out { fill: #d1d5db; }
+    .ok { fill: #4ade80; }
+    .accent { fill: #fb923c; font-weight: 600; }
+    .link { fill: #86efac; }
+    .title { font-size: 12px; fill: #9ca3af; }
+    .cover { fill: #000000; }
+    .l { opacity: 0; animation: show 1ms linear both; }
+    .cursor { fill: #4ade80; opacity: 0; animation: show 1ms linear both, blink 1s step-end infinite; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes type { from { transform: translateX(0); } to { transform: translateX(var(--w)); } }
+    @keyframes gone { to { opacity: 0; } }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .l, .cursor { opacity: 1; animation: none; }
+      .cover { display: none; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="299" rx="12" fill="#000000" stroke="#22c55e4d"/>
+  <path d="M0.5 12.5a12 12 0 0 1 12-12h815a12 12 0 0 1 12 12v19.5h-839z" fill="#111827"/>
+  <circle cx="24" cy="16" r="6" fill="#ef4444"/><circle cx="44" cy="16" r="6" fill="#eab308"/><circle cx="64" cy="16" r="6" fill="#22c55e"/>
+  <text x="420" y="20" text-anchor="middle" class="title">gentry@colorado: ~</text>
+  <g class="l" style="animation-delay:400ms">
+    <text x="28" y="64"><tspan class="prompt">$</tspan> <tspan class="cmd">whoami</tspan></text>
+    <rect class="cover" x="45" y="49" width="69" height="21" style="--w:69px;animation:type 270ms steps(6) 400ms both, gone 1ms linear 670ms forwards"/>
+  </g>
+  <g class="l" style="animation-delay:1020ms"><text x="28" y="90" class="accent">Gentry Riggen · Director of Software Engineering</text></g>
+  <g class="l" style="animation-delay:1140ms">
+    <text x="28" y="116"><tspan class="prompt">$</tspan> <tspan class="cmd">cat now.md</tspan></text>
+    <rect class="cover" x="45" y="101" width="105" height="21" style="--w:105px;animation:type 450ms steps(10) 1140ms both, gone 1ms linear 1590ms forwards"/>
+  </g>
+  <g class="l" style="animation-delay:1940ms"><text x="28" y="142" class="out">▸ building AI into our products, and building with it</text></g>
+  <g class="l" style="animation-delay:2060ms"><text x="28" y="168" class="out">▸ knowling.ai: a private memory that works with your AI</text></g>
+  <g class="l" style="animation-delay:2180ms"><text x="28" y="194" class="out">▸ 6 games for my kids · 217 releases in the last 12 months</text></g>
+  <g class="l" style="animation-delay:2300ms">
+    <text x="28" y="220"><tspan class="prompt">$</tspan> <tspan class="cmd">./ship --latest</tspan></text>
+    <rect class="cover" x="45" y="205" width="150" height="21" style="--w:150px;animation:type 675ms steps(15) 2300ms both, gone 1ms linear 2975ms forwards"/>
+  </g>
+  <g class="l" style="animation-delay:3325ms"><text x="28" y="246" class="ok">✓ Shipwreck 1.35.0 · The Icon of the Seas</text></g>
+  <rect class="cursor" x="28" y="259" width="9" height="17" style="animation-delay:3445ms, 3445ms"/>
+</svg>

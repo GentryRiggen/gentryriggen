@@ -1,0 +1,10 @@
+{
+  "name": "gentryriggen-profile",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test scripts/lib/*.test.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

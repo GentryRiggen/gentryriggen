@@ -1,0 +1,103 @@
+{
+  "contributions": 6647,
+  "releasesLast12Months": 217,
+  "gamesLive": 6,
+  "weeks": [
+    15,
+    0,
+    0,
+    9,
+    4,
+    6,
+    32,
+    107,
+    59,
+    59,
+    0,
+    138,
+    65,
+    70,
+    51,
+    26,
+    33,
+    41,
+    29,
+    42,
+    29,
+    47,
+    44,
+    14,
+    70,
+    122,
+    67,
+    68,
+    0,
+    30,
+    102,
+    23,
+    93,
+    195,
+    81,
+    73,
+    131,
+    112,
+    114,
+    133,
+    304,
+    295,
+    379,
+    157,
+    193,
+    309,
+    459,
+    341,
+    633,
+    505,
+    616,
+    93
+  ],
+  "latest": [
+    {
+      "game": "Shipwreck",
+      "slug": "shipwreck",
+      "version": "1.35.0",
+      "date": "2026-12-06",
+      "title": "The Icon of the Seas"
+    },
+    {
+      "game": "Flamelings",
+      "slug": "flamelings",
+      "version": "2.2.0",
+      "date": "2026-12-01",
+      "title": "Comet Home"
+    },
+    {
+      "game": "Ship Builder",
+      "slug": "ship-builder",
+      "version": "2.41.1",
+      "date": "2026-11-16",
+      "title": "Works on older iPads"
+    },
+    {
+      "game": "Ever Onward",
+      "slug": "ever-onward",
+      "version": "1.39.2",
+      "date": "2026-11-16",
+      "title": "Works on older iPads"
+    },
+    {
+      "game": "Planet Smasher",
+      "slug": "planet-smasher",
+      "version": "1.4.1",
+      "date": "2026-11-16",
+      "title": "Works on older iPads"
+    },
+    {
+      "game": "Plane Builder",
+      "slug": "plane-builder",
+      "version": "1.15.2",
+      "date": "2026-11-02",
+      "title": "A fuel gauge you can read"
+    }
+  ]
+}
