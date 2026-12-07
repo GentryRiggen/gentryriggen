@@ -35,7 +35,7 @@ export function renderStatsSvg({ contributions, releases, gamesLive, weeks }, th
   const max = Math.max(1, ...w);
   const tiles = [
     [contributions, "contributions", "last 12 months"],
-    [releases, "game releases", "this year"],
+    [releases, "game releases", "last 12 months"],
     [gamesLive, "games live", "built for my kids"],
   ];
   const tileSvg = tiles
@@ -57,7 +57,7 @@ export function renderStatsSvg({ contributions, releases, gamesLive, weeks }, th
     })
     .join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 200" width="840" height="200" role="img" aria-label="${escapeXml(
-    `${fmt(contributions)} contributions in the last 12 months, ${fmt(releases)} game releases this year, ${gamesLive} games live`
+    `${fmt(contributions)} contributions in the last 12 months, ${fmt(releases)} game releases in the last 12 months, ${gamesLive} games live`
   )}">
   <style>
     .num { font: 700 34px ${MONO}; fill: ${t.ok}; }

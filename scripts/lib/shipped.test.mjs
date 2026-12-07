@@ -31,3 +31,15 @@ test("renders an escaped markdown list with version links", () => {
     "- [**Planet Smasher 1.4.1**](https://gentryriggen.com/planet-smasher/versions) · Smash &lt;b&gt;\\*big\\*&lt;/b&gt; \\[planets\\]\\_ · <sub>Nov 16</sub>"
   );
 });
+
+test("counts releases on or after a date", async () => {
+  const { releasesSince } = await import("./shipped.mjs");
+  assert.equal(releasesSince(byGame, "2026-11-30"), 3);
+  assert.equal(releasesSince(byGame, "2026-12-01"), 2);
+});
+
+test("latestPerGame keeps each game's newest release, newest first", async () => {
+  const { latestPerGame } = await import("./shipped.mjs");
+  const got = latestPerGame(byGame).map((r) => `${r.slug}@${r.version}`);
+  assert.deepEqual(got, ["shipwreck@1.28.10", "flamelings@2.2.0"]);
+});

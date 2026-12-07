@@ -45,3 +45,16 @@ export function renderShipped(items) {
     )
     .join("\n");
 }
+
+/** Releases dated on or after `isoDate` (YYYY-MM-DD). */
+export function releasesSince(byGame, isoDate) {
+  return Object.values(byGame).flat().filter((r) => r.date >= isoDate).length;
+}
+
+/** Each game's newest release, newest game first. */
+export function latestPerGame(byGame) {
+  return Object.keys(byGame)
+    .map((slug) => latestReleases({ [slug]: byGame[slug] }, 1)[0])
+    .filter(Boolean)
+    .sort((a, b) => b.date.localeCompare(a.date) || compareSemverDesc(a.version, b.version));
+}
