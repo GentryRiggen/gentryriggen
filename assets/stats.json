@@ -1,6 +1,6 @@
 {
-  "contributions": 6642,
-  "releasesLast12Months": 217,
+  "contributions": 6676,
+  "releasesLast12Months": 218,
   "gamesLive": 6,
   "weeks": [
     15,
@@ -54,15 +54,15 @@
     639,
     505,
     616,
-    102
+    136
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.35.0",
+      "version": "1.35.1",
       "date": "2026-12-06",
-      "title": "The Icon of the Seas"
+      "title": "The Icon of the Seas, big and wide"
     },
     {
       "game": "Flamelings",

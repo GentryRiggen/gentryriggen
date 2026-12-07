@@ -59,7 +59,7 @@ I lead software engineering at [John Burns Research and Consulting](https://jbre
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**Shipwreck 1.35.0**](https://gentryriggen.com/shipwreck/versions) · The Icon of the Seas · <sub>Dec 6</sub>
+- [**Shipwreck 1.35.1**](https://gentryriggen.com/shipwreck/versions) · The Icon of the Seas, big and wide · <sub>Dec 6</sub>
 - [**Flamelings 2.2.0**](https://gentryriggen.com/flamelings/versions) · Comet Home · <sub>Dec 1</sub>
 - [**Ship Builder 2.41.1**](https://gentryriggen.com/ship-builder/versions) · Works on older iPads · <sub>Nov 16</sub>
 - [**Ever Onward 1.39.2**](https://gentryriggen.com/ever-onward/versions) · Works on older iPads · <sub>Nov 16</sub>
