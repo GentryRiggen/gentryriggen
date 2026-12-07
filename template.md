@@ -9,7 +9,7 @@
 
 ## I turn ideas into things you can click.
 
-Director of Software Engineering at [John Burns Research and Consulting](https://jbrec.com). I was its first full-time engineer, and now I lead the software team. 15 years of shipping, from defense systems at Lockheed Martin to apps that tens of thousands of people open every month. Based in Colorado. 🏔️
+Director of Software Engineering at [John Burns Research and Consulting](https://jbrec.com), where I lead the reimagining of its platform: the products, the architecture, the team and the AI inside it. I came in as the first full-time product engineer, with a blank page. 15 years of shipping, from defense systems at Lockheed Martin to apps that tens of thousands of people open every month. Based in Colorado. 🏔️
 
 ### What I'm into right now
 
@@ -72,10 +72,10 @@ Director of Software Engineering at [John Burns Research and Consulting](https:/
 
 | | |
 |---|---|
-| **JBREC** · Director of Software Engineering | First full-time engineer. Built the team, the platform and the AI products. |
+| **JBREC** · Director of Software Engineering | Leading the reimagined platform and its AI products, from the first line of code and the first hire. |
 | **Lucra Sports** · Backend Lead | Led the backend for a multi-tenant sports-contest platform. |
 | **Side** · Payments Team Lead | Led 10+ engineers building payments for a real-estate platform. |
-| **IMS Global / 1EdTech** · Lead Engineer | Joined as engineer #2 and grew the team to 9. Moved 500 files to TypeScript and raised accessibility scores from ~30% to 93–100%. |
+| **IMS Global / 1EdTech** · Lead Engineer | Led a full platform rewrite and grew the team from 2 engineers to 9. Moved 500 files to TypeScript and raised accessibility scores from ~30% to 93–100%. |
 | **Church Community Builder** · Lead Engineer | Shipped its first iOS and Android apps, used by ~50k people a month. |
 | **TrainHeroic** · Senior Engineer | Took a fitness startup's web stack mobile. |
 | **Lockheed Martin** · Software Engineer | Defense software by day. Shipped my own App Store app by night. |
