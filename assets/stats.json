@@ -1,6 +1,6 @@
 {
-  "contributions": 6676,
-  "releasesLast12Months": 218,
+  "contributions": 6710,
+  "releasesLast12Months": 219,
   "gamesLive": 6,
   "weeks": [
     15,
@@ -54,15 +54,15 @@
     639,
     505,
     616,
-    136
+    170
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.35.1",
-      "date": "2026-12-06",
-      "title": "The Icon of the Seas, big and wide"
+      "version": "1.36.0",
+      "date": "2026-12-07",
+      "title": "The Normandie and the fire at Pier 88"
     },
     {
       "game": "Flamelings",
