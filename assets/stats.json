@@ -1,6 +1,6 @@
 {
-  "contributions": 6710,
-  "releasesLast12Months": 219,
+  "contributions": 6748,
+  "releasesLast12Months": 221,
   "gamesLive": 6,
   "weeks": [
     15,
@@ -54,15 +54,15 @@
     639,
     505,
     616,
-    170
+    208
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.36.0",
+      "version": "1.38.0",
       "date": "2026-12-07",
-      "title": "The Normandie and the fire at Pier 88"
+      "title": "The Empress of Ireland and the Storstad in the fog"
     },
     {
       "game": "Flamelings",
