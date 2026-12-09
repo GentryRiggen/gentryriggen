@@ -1,6 +1,6 @@
 {
-  "contributions": 6748,
-  "releasesLast12Months": 221,
+  "contributions": 6799,
+  "releasesLast12Months": 222,
   "gamesLive": 6,
   "weeks": [
     15,
@@ -54,15 +54,15 @@
     639,
     505,
     616,
-    208
+    259
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.38.0",
-      "date": "2026-12-07",
-      "title": "The Empress of Ireland and the Storstad in the fog"
+      "version": "1.39.0",
+      "date": "2026-12-09",
+      "title": "The American Heritage and the Atlantic Asphalt on the Mississippi"
     },
     {
       "game": "Flamelings",
