@@ -44,7 +44,7 @@ More games: [Flamelings](https://gentryriggen.com/flamelings) · [Planet Smasher
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**Shipwreck 1.39.0**](https://gentryriggen.com/shipwreck/versions) · The American Heritage and the Atlantic Asphalt on the Mississippi · <sub>Dec 9</sub>
+- [**Shipwreck 1.41.0**](https://gentryriggen.com/shipwreck/versions) · The giant ships glow, play and show their holes · <sub>Dec 9</sub>
 - [**Flamelings 2.2.0**](https://gentryriggen.com/flamelings/versions) · Comet Home · <sub>Dec 1</sub>
 - [**Ship Builder 2.41.1**](https://gentryriggen.com/ship-builder/versions) · Works on older iPads · <sub>Nov 16</sub>
 - [**Ever Onward 1.39.2**](https://gentryriggen.com/ever-onward/versions) · Works on older iPads · <sub>Nov 16</sub>
