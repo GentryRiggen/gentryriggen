@@ -1,6 +1,6 @@
 {
-  "contributions": 6834,
-  "releasesLast12Months": 224,
+  "contributions": 6863,
+  "releasesLast12Months": 226,
   "gamesLive": 6,
   "weeks": [
     15,
@@ -54,15 +54,15 @@
     639,
     505,
     616,
-    294
+    323
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.41.0",
-      "date": "2026-12-09",
-      "title": "The giant ships glow, play and show their holes"
+      "version": "1.43.0",
+      "date": "2026-12-10",
+      "title": "The Carnival Triumph and the Poop Cruise"
     },
     {
       "game": "Flamelings",
