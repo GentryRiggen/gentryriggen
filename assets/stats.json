@@ -1,6 +1,6 @@
 {
-  "contributions": 6863,
-  "releasesLast12Months": 226,
+  "contributions": 6900,
+  "releasesLast12Months": 228,
   "gamesLive": 6,
   "weeks": [
     15,
@@ -54,15 +54,15 @@
     639,
     505,
     616,
-    323
+    360
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.43.0",
-      "date": "2026-12-10",
-      "title": "The Carnival Triumph and the Poop Cruise"
+      "version": "1.44.0",
+      "date": "2026-12-11",
+      "title": "The Endurance, squeezed by the ice — and everyone survived"
     },
     {
       "game": "Flamelings",
