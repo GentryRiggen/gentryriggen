@@ -1,9 +1,8 @@
 {
-  "contributions": 6900,
-  "releasesLast12Months": 228,
+  "contributions": 6934,
+  "releasesLast12Months": 234,
   "gamesLive": 6,
   "weeks": [
-    15,
     0,
     0,
     9,
@@ -54,15 +53,16 @@
     639,
     505,
     616,
-    360
+    385,
+    9
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.44.0",
-      "date": "2026-12-11",
-      "title": "The Endurance, squeezed by the ice — and everyone survived"
+      "version": "1.51.0",
+      "date": "2026-12-12",
+      "title": "Aim it yourself: the ship crash 2.0"
     },
     {
       "game": "Flamelings",

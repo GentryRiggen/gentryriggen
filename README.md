@@ -44,7 +44,7 @@ More games: [Flamelings](https://gentryriggen.com/flamelings) · [Planet Smasher
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**Shipwreck 1.44.0**](https://gentryriggen.com/shipwreck/versions) · The Endurance, squeezed by the ice — and everyone survived · <sub>Dec 11</sub>
+- [**Shipwreck 1.51.0**](https://gentryriggen.com/shipwreck/versions) · Aim it yourself: the ship crash 2.0 · <sub>Dec 12</sub>
 - [**Flamelings 2.2.0**](https://gentryriggen.com/flamelings/versions) · Comet Home · <sub>Dec 1</sub>
 - [**Ship Builder 2.41.1**](https://gentryriggen.com/ship-builder/versions) · Works on older iPads · <sub>Nov 16</sub>
 - [**Ever Onward 1.39.2**](https://gentryriggen.com/ever-onward/versions) · Works on older iPads · <sub>Nov 16</sub>
