@@ -1,6 +1,6 @@
 {
-  "contributions": 6934,
-  "releasesLast12Months": 234,
+  "contributions": 7019,
+  "releasesLast12Months": 244,
   "gamesLive": 6,
   "weeks": [
     0,
@@ -54,15 +54,15 @@
     505,
     616,
     385,
-    9
+    109
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.51.0",
-      "date": "2026-12-12",
-      "title": "Aim it yourself: the ship crash 2.0"
+      "version": "1.57.0",
+      "date": "2026-12-13",
+      "title": "The Vasa, the ship that sank in her own harbour"
     },
     {
       "game": "Flamelings",
