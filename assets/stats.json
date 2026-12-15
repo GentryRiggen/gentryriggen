@@ -1,6 +1,6 @@
 {
-  "contributions": 7019,
-  "releasesLast12Months": 244,
+  "contributions": 7149,
+  "releasesLast12Months": 255,
   "gamesLive": 6,
   "weeks": [
     0,
@@ -54,15 +54,15 @@
     505,
     616,
     385,
-    109
+    239
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.57.0",
-      "date": "2026-12-13",
-      "title": "The Vasa, the ship that sank in her own harbour"
+      "version": "1.66.0",
+      "date": "2026-12-14",
+      "title": "Crack! The ice really breaks the Endurance"
     },
     {
       "game": "Flamelings",
