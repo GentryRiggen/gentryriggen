@@ -1,6 +1,6 @@
 {
-  "contributions": 7149,
-  "releasesLast12Months": 255,
+  "contributions": 7202,
+  "releasesLast12Months": 257,
   "gamesLive": 6,
   "weeks": [
     0,
@@ -54,15 +54,15 @@
     505,
     616,
     385,
-    239
+    292
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.66.0",
-      "date": "2026-12-14",
-      "title": "Crack! The ice really breaks the Endurance"
+      "version": "1.67.1",
+      "date": "2026-12-15",
+      "title": "Every ship sinks in the little lake"
     },
     {
       "game": "Flamelings",
