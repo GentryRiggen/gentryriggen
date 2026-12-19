@@ -44,12 +44,12 @@ More games: [Flamelings](https://gentryriggen.com/flamelings) · [Planet Smasher
 ### Recently shipped
 
 <!-- shipped:start -->
-- [**Shipwreck 1.67.1**](https://gentryriggen.com/shipwreck/versions) · Every ship sinks in the little lake · <sub>Dec 15</sub>
-- [**Flamelings 2.2.0**](https://gentryriggen.com/flamelings/versions) · Comet Home · <sub>Dec 1</sub>
-- [**Ship Builder 2.41.1**](https://gentryriggen.com/ship-builder/versions) · Works on older iPads · <sub>Nov 16</sub>
-- [**Ever Onward 1.39.2**](https://gentryriggen.com/ever-onward/versions) · Works on older iPads · <sub>Nov 16</sub>
-- [**Planet Smasher 1.4.1**](https://gentryriggen.com/planet-smasher/versions) · Works on older iPads · <sub>Nov 16</sub>
-- [**Plane Builder 1.15.2**](https://gentryriggen.com/plane-builder/versions) · A fuel gauge you can read · <sub>Nov 2</sub>
+- [**Ship Builder 2.43.0**](https://gentryriggen.com/ship-builder/versions) · Your ships on any device · <sub>Dec 18</sub>
+- [**Flamelings 2.4.0**](https://gentryriggen.com/flamelings/versions) · Keep your Flamelings safe · <sub>Dec 18</sub>
+- [**Shipwreck 1.69.0**](https://gentryriggen.com/shipwreck/versions) · Keep your game on any device · <sub>Dec 18</sub>
+- [**Ever Onward 1.41.0**](https://gentryriggen.com/ever-onward/versions) · Keep your game on any device · <sub>Dec 18</sub>
+- [**Plane Builder 1.17.0**](https://gentryriggen.com/plane-builder/versions) · Your planes on any device · <sub>Dec 18</sub>
+- [**Planet Smasher 1.5.0**](https://gentryriggen.com/planet-smasher/versions) · Keep your stars safe · <sub>Dec 18</sub>
 <!-- shipped:end -->
 
 <picture>

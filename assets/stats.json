@@ -1,6 +1,6 @@
 {
-  "contributions": 7311,
-  "releasesLast12Months": 257,
+  "contributions": 7354,
+  "releasesLast12Months": 274,
   "gamesLive": 6,
   "weeks": [
     0,
@@ -54,50 +54,50 @@
     505,
     616,
     385,
-    401
+    444
   ],
   "latest": [
     {
-      "game": "Shipwreck",
-      "slug": "shipwreck",
-      "version": "1.67.1",
-      "date": "2026-12-15",
-      "title": "Every ship sinks in the little lake"
+      "game": "Ship Builder",
+      "slug": "ship-builder",
+      "version": "2.43.0",
+      "date": "2026-12-18",
+      "title": "Your ships on any device"
     },
     {
       "game": "Flamelings",
       "slug": "flamelings",
-      "version": "2.2.0",
-      "date": "2026-12-01",
-      "title": "Comet Home"
+      "version": "2.4.0",
+      "date": "2026-12-18",
+      "title": "Keep your Flamelings safe"
     },
     {
-      "game": "Ship Builder",
-      "slug": "ship-builder",
-      "version": "2.41.1",
-      "date": "2026-11-16",
-      "title": "Works on older iPads"
+      "game": "Shipwreck",
+      "slug": "shipwreck",
+      "version": "1.69.0",
+      "date": "2026-12-18",
+      "title": "Keep your game on any device"
     },
     {
       "game": "Ever Onward",
       "slug": "ever-onward",
-      "version": "1.39.2",
-      "date": "2026-11-16",
-      "title": "Works on older iPads"
-    },
-    {
-      "game": "Planet Smasher",
-      "slug": "planet-smasher",
-      "version": "1.4.1",
-      "date": "2026-11-16",
-      "title": "Works on older iPads"
+      "version": "1.41.0",
+      "date": "2026-12-18",
+      "title": "Keep your game on any device"
     },
     {
       "game": "Plane Builder",
       "slug": "plane-builder",
-      "version": "1.15.2",
-      "date": "2026-11-02",
-      "title": "A fuel gauge you can read"
+      "version": "1.17.0",
+      "date": "2026-12-18",
+      "title": "Your planes on any device"
+    },
+    {
+      "game": "Planet Smasher",
+      "slug": "planet-smasher",
+      "version": "1.5.0",
+      "date": "2026-12-18",
+      "title": "Keep your stars safe"
     }
   ]
 }
