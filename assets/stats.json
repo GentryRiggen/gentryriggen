@@ -1,9 +1,8 @@
 {
-  "contributions": 7354,
-  "releasesLast12Months": 274,
+  "contributions": 7383,
+  "releasesLast12Months": 276,
   "gamesLive": 6,
   "weeks": [
-    0,
     0,
     9,
     4,
@@ -54,9 +53,24 @@
     505,
     616,
     385,
-    444
+    473,
+    0
   ],
   "latest": [
+    {
+      "game": "Flamelings",
+      "slug": "flamelings",
+      "version": "2.4.1",
+      "date": "2026-12-19",
+      "title": "Letters packed in"
+    },
+    {
+      "game": "Ever Onward",
+      "slug": "ever-onward",
+      "version": "1.41.1",
+      "date": "2026-12-19",
+      "title": "Letters packed in"
+    },
     {
       "game": "Ship Builder",
       "slug": "ship-builder",
@@ -65,23 +79,9 @@
       "title": "Your ships on any device"
     },
     {
-      "game": "Flamelings",
-      "slug": "flamelings",
-      "version": "2.4.0",
-      "date": "2026-12-18",
-      "title": "Keep your Flamelings safe"
-    },
-    {
       "game": "Shipwreck",
       "slug": "shipwreck",
       "version": "1.69.0",
-      "date": "2026-12-18",
-      "title": "Keep your game on any device"
-    },
-    {
-      "game": "Ever Onward",
-      "slug": "ever-onward",
-      "version": "1.41.0",
       "date": "2026-12-18",
       "title": "Keep your game on any device"
     },
