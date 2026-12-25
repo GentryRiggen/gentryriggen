@@ -44,10 +44,10 @@ More games: [Flamelings](https://gentryriggen.com/flamelings) · [Planet Smasher
 ### Recently shipped
 
 <!-- shipped:start -->
+- [**Shipwreck 1.75.1**](https://gentryriggen.com/shipwreck/versions) · Every run starts fresh · <sub>Dec 25</sub>
 - [**Flamelings 2.4.1**](https://gentryriggen.com/flamelings/versions) · Letters packed in · <sub>Dec 19</sub>
 - [**Ever Onward 1.41.1**](https://gentryriggen.com/ever-onward/versions) · Letters packed in · <sub>Dec 19</sub>
 - [**Ship Builder 2.43.0**](https://gentryriggen.com/ship-builder/versions) · Your ships on any device · <sub>Dec 18</sub>
-- [**Shipwreck 1.69.0**](https://gentryriggen.com/shipwreck/versions) · Keep your game on any device · <sub>Dec 18</sub>
 - [**Plane Builder 1.17.0**](https://gentryriggen.com/plane-builder/versions) · Your planes on any device · <sub>Dec 18</sub>
 - [**Planet Smasher 1.5.0**](https://gentryriggen.com/planet-smasher/versions) · Keep your stars safe · <sub>Dec 18</sub>
 <!-- shipped:end -->

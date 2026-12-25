@@ -1,6 +1,6 @@
 {
-  "contributions": 7410,
-  "releasesLast12Months": 276,
+  "contributions": 7438,
+  "releasesLast12Months": 285,
   "gamesLive": 6,
   "weeks": [
     0,
@@ -54,9 +54,16 @@
     616,
     385,
     473,
-    42
+    70
   ],
   "latest": [
+    {
+      "game": "Shipwreck",
+      "slug": "shipwreck",
+      "version": "1.75.1",
+      "date": "2026-12-25",
+      "title": "Every run starts fresh"
+    },
     {
       "game": "Flamelings",
       "slug": "flamelings",
@@ -77,13 +84,6 @@
       "version": "2.43.0",
       "date": "2026-12-18",
       "title": "Your ships on any device"
-    },
-    {
-      "game": "Shipwreck",
-      "slug": "shipwreck",
-      "version": "1.69.0",
-      "date": "2026-12-18",
-      "title": "Keep your game on any device"
     },
     {
       "game": "Plane Builder",
