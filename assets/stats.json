@@ -1,6 +1,6 @@
 {
-  "contributions": 7486,
-  "releasesLast12Months": 300,
+  "contributions": 7490,
+  "releasesLast12Months": 301,
   "gamesLive": 6,
   "weeks": [
     9,
@@ -54,9 +54,16 @@
     385,
     473,
     118,
-    0
+    4
   ],
   "latest": [
+    {
+      "game": "Shipwreck",
+      "slug": "shipwreck",
+      "version": "1.86.0",
+      "date": "2026-12-27",
+      "title": "Everybody jumps, always"
+    },
     {
       "game": "Ship Builder",
       "slug": "ship-builder",
@@ -70,13 +77,6 @@
       "version": "2.5.0",
       "date": "2026-12-26",
       "title": "A cozy menu"
-    },
-    {
-      "game": "Shipwreck",
-      "slug": "shipwreck",
-      "version": "1.85.0",
-      "date": "2026-12-26",
-      "title": "The Carpathia in the film"
     },
     {
       "game": "Ever Onward",

@@ -44,9 +44,9 @@ More games: [Flamelings](https://gentryriggen.com/flamelings) · [Planet Smasher
 ### Recently shipped
 
 <!-- shipped:start -->
+- [**Shipwreck 1.86.0**](https://gentryriggen.com/shipwreck/versions) · Everybody jumps, always · <sub>Dec 27</sub>
 - [**Ship Builder 2.44.0**](https://gentryriggen.com/ship-builder/versions) · The blueprint menu · <sub>Dec 26</sub>
 - [**Flamelings 2.5.0**](https://gentryriggen.com/flamelings/versions) · A cozy menu · <sub>Dec 26</sub>
-- [**Shipwreck 1.85.0**](https://gentryriggen.com/shipwreck/versions) · The Carpathia in the film · <sub>Dec 26</sub>
 - [**Ever Onward 1.42.0**](https://gentryriggen.com/ever-onward/versions) · A menu made of pixels · <sub>Dec 26</sub>
 - [**Plane Builder 1.18.0**](https://gentryriggen.com/plane-builder/versions) · A menu in the clouds · <sub>Dec 26</sub>
 - [**Planet Smasher 1.6.0**](https://gentryriggen.com/planet-smasher/versions) · Mission control · <sub>Dec 26</sub>
