@@ -1,6 +1,6 @@
 {
-  "contributions": 7490,
-  "releasesLast12Months": 301,
+  "contributions": 7520,
+  "releasesLast12Months": 311,
   "gamesLive": 6,
   "weeks": [
     9,
@@ -54,15 +54,22 @@
     385,
     473,
     118,
-    4
+    34
   ],
   "latest": [
     {
       "game": "Shipwreck",
       "slug": "shipwreck",
-      "version": "1.86.0",
-      "date": "2026-12-27",
-      "title": "Everybody jumps, always"
+      "version": "1.95.0",
+      "date": "2026-12-28",
+      "title": "Bath time in 2D, and Bath time fixed"
+    },
+    {
+      "game": "Planet Smasher",
+      "slug": "planet-smasher",
+      "version": "1.7.0",
+      "date": "2026-12-28",
+      "title": "The giant rubber duck"
     },
     {
       "game": "Ship Builder",
@@ -91,13 +98,6 @@
       "version": "1.18.0",
       "date": "2026-12-26",
       "title": "A menu in the clouds"
-    },
-    {
-      "game": "Planet Smasher",
-      "slug": "planet-smasher",
-      "version": "1.6.0",
-      "date": "2026-12-26",
-      "title": "Mission control"
     }
   ]
 }
